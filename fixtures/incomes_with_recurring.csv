@@ -1,0 +1,36 @@
+user_id,amount,currency,source,occurred_on,is_recurring,recurring_day
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-11-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,8000.00,INR,Freelance,2025-11-05,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1200.00,INR,Dividends,2025-11-10,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,3500.00,INR,Freelance,2025-11-15,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-10-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,12000.00,INR,Bonus,2025-10-05,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,5000.00,INR,Freelance,2025-10-12,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,2500.00,INR,Investment Returns,2025-10-20,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-09-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,6500.00,INR,Side Hustle,2025-09-08,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,800.00,INR,Interest,2025-09-15,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-08-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,15000.00,INR,Freelance,2025-08-10,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,3000.00,INR,Gifts,2025-08-15,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-07-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,9000.00,INR,Freelance,2025-07-08,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1500.00,INR,Dividends,2025-07-20,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-06-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,7500.00,INR,Side Hustle,2025-06-12,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,2000.00,INR,Commission,2025-06-18,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-05-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,10000.00,INR,Freelance,2025-05-05,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,5000.00,INR,Rental Income,2025-05-10,true,10
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-04-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,8500.00,INR,Freelance,2025-04-08,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,5000.00,INR,Rental Income,2025-04-10,true,10
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-03-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,12000.00,INR,Business,2025-03-12,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,5000.00,INR,Rental Income,2025-03-10,true,10
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-02-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,6000.00,INR,Freelance,2025-02-15,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,5000.00,INR,Rental Income,2025-02-10,true,10
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,52500.00,INR,Salary,2025-01-01,true,1
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,20000.00,INR,Bonus,2025-01-15,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,5000.00,INR,Rental Income,2025-01-10,true,10

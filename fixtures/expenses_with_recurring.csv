@@ -1,0 +1,41 @@
+user_id,amount,currency,description,occurred_on,category_id,is_recurring,recurring_day
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1200.50,INR,Weekly groceries,2025-11-01,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,399.00,INR,Metro recharge,2025-11-02,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,2500.00,INR,Monthly electricity,2025-11-03,Bills & Utilities,true,3
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,850.75,INR,Coffee with friends,2025-11-04,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,12999.00,INR,Monthly rent,2025-11-05,Bills & Utilities,true,5
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,560.00,INR,Phone bill,2025-11-10,Bills & Utilities,true,10
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,220.00,INR,Parking fees,2025-11-12,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1799.00,INR,New shoes,2025-11-15,Shopping,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,75.00,INR,Evening snacks,2025-11-16,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,599.00,INR,Netflix subscription,2025-11-18,Entertainment,true,18
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1500.00,INR,Gym membership,2025-11-20,Fitness,true,20
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,432.00,INR,Taxi to airport,2025-10-15,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,999.00,INR,Spotify premium,2025-10-20,Entertainment,true,20
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,2400.00,INR,Monthly groceries,2025-10-25,Groceries,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,310.00,INR,Bus pass,2025-10-28,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1450.00,INR,Dinner at restaurant,2025-10-30,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,289.00,INR,Medicine,2025-09-08,Healthcare,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,6500.00,INR,Flight ticket,2025-09-12,Travel,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,3200.00,INR,Hotel booking,2025-09-15,Travel,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,480.00,INR,Cab ride,2025-09-16,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,210.00,INR,Snacks,2025-09-20,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,9999.00,INR,New laptop,2025-08-05,Shopping,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,125.00,INR,Bakery items,2025-08-08,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,350.00,INR,Auto ride,2025-08-10,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,2200.00,INR,Grocery shopping,2025-08-15,Groceries,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,499.00,INR,New t-shirt,2025-08-18,Shopping,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,780.00,INR,Cooking gas,2025-08-20,Bills & Utilities,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1500.00,INR,Doctor consultation,2025-07-04,Healthcare,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,320.00,INR,Coffee,2025-07-08,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,890.00,INR,Books,2025-07-12,Education,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1750.00,INR,Weekend brunch,2025-07-15,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,410.00,INR,Taxi,2025-07-20,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,299.00,INR,Snacks,2025-07-25,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,13000.00,INR,Monthly rent,2025-06-05,Bills & Utilities,true,5
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,2200.00,INR,Groceries,2025-06-10,Groceries,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,500.00,INR,Internet bill,2025-06-15,Bills & Utilities,true,15
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,1250.00,INR,Dinner out,2025-05-12,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,75.00,INR,Tea & snacks,2025-05-18,Food & Dining,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,600.00,INR,Petrol,2025-05-25,Transportation,false,
+4e14fd56-f0ca-4159-bf0c-54b0914c6df8,250.00,INR,Haircut,2025-05-28,Personal Care,false,
